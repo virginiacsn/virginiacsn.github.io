@@ -24,9 +24,7 @@ const projects = (await getCollection("projects"))
             class="w-40 h-40 rounded-full object-cover flex-shrink-0 ring-1 ring-offset-4 ring-offset-white dark:ring-offset-gray-800 ring-gray-500 dark:ring-white"
           />
           <div class="flex flex-col gap-3">
-            <h4
-              class="font-semibold text-xl text-black dark:text-white leading-none"
-            >
+            <h4 class="font-semibold text-xl text-black dark:text-white leading-none">
               Hi, I'm Virginia!
             </h4>
             <!-- Title placeholder -->
@@ -35,18 +33,15 @@ const projects = (await getCollection("projects"))
             </p>
             <!-- Tags placeholder -->
             <div class="flex flex-wrap gap-2">
-              <span
-                class="px-3 py-1 rounded-full text-sm bg-gray-200 dark:bg-gray-700 text-gray-600 dark:text-gray-300"
-                >movement control</span
-              >
-              <span
-                class="px-3 py-1 rounded-full text-sm bg-gray-200 dark:bg-gray-700 text-gray-600 dark:text-gray-300"
-                >neural electrophysiology</span
-              >
-              <span
-                class="px-3 py-1 rounded-full text-sm bg-gray-200 dark:bg-gray-700 text-gray-600 dark:text-gray-300"
-                >BCIs</span
-              >
+              <span class="px-3 py-1 rounded-full text-sm bg-gray-200 dark:bg-gray-700 text-gray-600 dark:text-gray-300">
+                movement control
+              </span>
+              <span class="px-3 py-1 rounded-full text-sm bg-gray-200 dark:bg-gray-700 text-gray-600 dark:text-gray-300">
+                neural electrophysiology
+              </span>
+              <span class="px-3 py-1 rounded-full text-sm bg-gray-200 dark:bg-gray-700 text-gray-600 dark:text-gray-300">
+                BCIs
+              </span>
             </div>
           </div>
         </div>
@@ -68,42 +63,62 @@ const projects = (await getCollection("projects"))
             <Link
               href="https://ediss.uni-goettingen.de/handle/11858/15872?locale-attribute=en"
               aria-label="Astro Nano on Github"
-              external>PhD</Link
+              external
             >
+              PhD
+            </Link>
             in Systems Neuroscience at the
             <Link
               href="https://www.dpz.eu/en/cognitive-neuroscience-unit"
               aria-label="Astro Nano on Github"
-              external>German Primate Center</Link
-            >, where I studied the effect of arm sensory uncertainty on how we
+              external
+            >
+              German Primate Center
+            </Link>
+            , where I studied the effect of arm sensory uncertainty on how we
             control our movements and learn new ones. Before that, I worked as a
             research assistant at the
             <Link
               href="https://www.fchampalimaud.org/research/groups/carey"
               aria-label="Astro Nano on Github"
-              external>Champalimaud Foundation</Link
-            >, where I explored molecular neuromodulation techniques and the
-            cerebellum's role in locomotion. Even longer ago, I trained as a
-            biomedical engineer at <Link
+              external
+            >
+              Champalimaud Foundation
+            </Link>
+            , where I explored neuromodulation techniques and the cerebellum's
+            role in locomotion. My background is in biomedical engineering,
+            doing my BSc at{" "}
+            <Link
               href="https://www.uc3m.es/bachelor-degree/biomedical"
               aria-label="Astro Nano on Github"
-              external>Universidad Carlos III de Madrid</Link
-            > and
+              external
+            >
+              Universidad Carlos III de Madrid
+            </Link>{" "}
+            and my MSc at
             <Link
               href="https://www.tudelft.nl/en/me/about/departments/biomechanical-engineering"
               aria-label="Astro Nano on Github"
-              external>Delft University of Technology</Link
-            >, including an internship at <Link
+              external
+            >
+              Delft University of Technology
+            </Link>
+            , including an internship at{" "}
+            <Link
               href="https://miller-limblab.squarespace.com/"
               aria-label="Astro Nano on Github"
-              external>Northwestern University</Link
-            >.
+              external
+            >
+              Northwestern University
+            </Link>
+            .
           </p>
           <p class="animate">
-            <span class="font-sans italic">What's next?</span> I'm interested in moving
-            into translational work within neurotechnology, wearables, and digital
-            health. I'm driven by having a positive impact on people's health and
-            contributing to the technology that makes that possible.
+            <span class="font-sans italic">What's next?</span> I'm interested in
+            moving into translational work within neurotechnology, wearables,
+            and digital health. I'm driven by having a positive impact on
+            people's health and contributing to the technology that makes that
+            possible.
           </p>
           <p class="animate"></p>
         </article>
@@ -119,13 +134,11 @@ const projects = (await getCollection("projects"))
             class="grid grid-cols-1 sm:grid-cols-3 gap-4"
             style="grid-auto-rows: 1fr;"
           >
-            {
-              projects.map((project) => (
-                <li class="h-full">
-                  <ProjectCard entry={project} />
-                </li>
-              ))
-            }
+            {projects.map((project) => (
+              <li class="h-full">
+                <ProjectCard entry={project} />
+              </li>
+            ))}
           </ul>
         </section>
 
@@ -141,8 +154,9 @@ const projects = (await getCollection("projects"))
                 external
                 aria-label={`${SITE.NAME} on LinkedIn`}
               >
-                LinkedIn</Link
-              > or send me an <span class="js-email-link"></span>. I'm happy to
+                LinkedIn
+              </Link>{" "}
+              or send me an <span class="js-email-link"></span>. I'm happy to
               chat!
             </p>
           </article>
